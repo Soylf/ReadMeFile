@@ -1,0 +1,58 @@
+.card {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 40px;
+    flex: 1 1 300px;
+    min-width: 250px;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 2px 5px 5px #a38ec6, -2px 5px 5px #a38ec6;
+}
+
+.card h3 {
+    text-align: center;
+    font-size: 50px;
+}
+.card p {
+    text-align: center;
+    font-size: 50px;
+}
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 120px;
+}
+.toggle-btn {
+    margin-top: 12px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #93675a;
+    border: 1px solid #b12b2b;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.toggle-btn:hover {
+    background-color: #b12b2b;
+    border: 1px solid #93675a;
+}
+.toggle-btn:active {
+    transform: scale(0.98);
+}
+
+.hidden {
+    display: none;
+}
+
+.hidden.show {
+    display: block;
+}
+
+.show {
+    display: block;
+}
+
+.show.hidden {
+    display: none;
+}

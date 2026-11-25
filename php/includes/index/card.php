@@ -48,9 +48,19 @@ $cardContainer = [
     foreach($cardContainer as $card) {
         echo '
             <div class="card">
-                <h3>' . $card['title'] . '</h3>
-                <img src="' . $card['img'] . '" alt="' . $card['alt'] . '">
-                <p>' . $card['description'] . '</p>
+                <div class= "show">
+                    <h3>' . $card['title'] . '</h3>
+                    <img src="' . $card['img'] . '" alt="' . $card['alt'] . '">
+                </div>
+
+                <div class="hidden">
+                    <img src="' . $card['img'] . '" alt="' . $card['alt'] . '">
+                    <p>' . $card['description'] . '</p>
+                 </div>
+
+             <button type="button" class="toggle-btn" onclick="closeAndOpenCard(this)">
+                                         Войти в Ликаона
+                             </button>
             </div>';
     }
 ?>
