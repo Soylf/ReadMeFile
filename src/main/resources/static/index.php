@@ -27,27 +27,9 @@
     <div class="grid-section">
       <h2>Список трэков Ликаона</h2>
 
-      <div class="cont" id="cont">
-        <div class="card">
-          <h3>Дырявый</h3>
-          <img src="img/likaon1.jpg" alt="desc1">
-          <p>Он продырявил своим... Продолжение следует</p>
-        </div>
-
-        <div class="card">
-          <h3>ВелЛи</h3>
-          <img src="img/likaon2.jpg" alt="desc2">
-          <p>Ликаон и Велина встретились в пабе и он показал свой... Прожолжение следует</p>
-        </div>
-
-        <div class="card">
-          <h3>Выйти из игры</h3>
-          <img src="img/likaon3.jpg" alt="desc3">
-          <p>У него настолько был большой что он вышел за игру</p>
-        </div>
-
-      </div>
-    </div>
+     <div class="cont" id="cont">
+       <?php require 'php/includes/index/card.php'; ?>
+     </div>
 
         <h2>Ответ привилегированного человека, очень крутого, да-да!!!</h2>
     <div class="feedback-container" id="feedback-container"></div>

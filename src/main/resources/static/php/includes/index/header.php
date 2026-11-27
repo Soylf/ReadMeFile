@@ -15,6 +15,6 @@
     <link rel="stylesheet" href="css/body/masterBody.css">
     <link rel="stylesheet" href="css/menu.css">
     <link rel="stylesheet" href="css/theme.css">
-    <link rel="stylesheet" href="css/feedbackContainer.css">
+    <link rel="stylesheet" href="css/card.css">
 </head>
 <?php require 'php/includes/index/bodyTheme.php'; ?>
