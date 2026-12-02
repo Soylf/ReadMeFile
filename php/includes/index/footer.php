@@ -4,4 +4,5 @@
 ?>
 </body>
 <script src="js/cardHidden.js"></script>
+<script src="js/burgerMenu.js"></script>
 </html>

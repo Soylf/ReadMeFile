@@ -7,7 +7,11 @@
     min-width: 250px;
     max-width: 600px;
     border-radius: 20px;
-    box-shadow: 2px 5px 5px #a38ec6, -2px 5px 5px #a38ec6;
+    box-shadow:
+            2px 5px 5px #a38ec6,
+            -2px 5px 5px #a38ec6,
+            2px -3px 5px rgba(163, 142, 198, 0.45),
+            -2px -3px 5px rgba(163, 142, 198, 0.45);
 }
 
 .card h3 {

@@ -5,13 +5,17 @@
 
   <?php require 'php/includes/gradient.php'; ?>
 
-  <div class="menu">
-        <a href="#mmm">Главная</a>
-        <a href="#cont">Трэки ликаона</a>
-        <a href="#hero">Об трэках мсиЛикаона</a>
-        <a href="#over">Внушать что сказал Ликаон</a>
-        <a href="feedbackForm.php"> Форма обратной связи</a>
-      </div>
+  <div class="menu-nav">
+      <button class="burger-btn" id="burger-btn" onclick="burgerMenu(this)">Меню</button>
+
+        <div class="menu" id="menu">
+              <a href="#mmm">Главная</a>
+              <a href="#cont">Трэки ликаона</a>
+              <a href="#hero">Об трэках мсиЛикаона</a>
+              <a href="#over">Внушать что сказал Ликаон</a>
+              <a href="feedbackForm.php"> Форма обратной связи</a>
+            </div>
+  </div>
 
     <div class="header">
       <img src="img/logo.jpg" alt="Logo">

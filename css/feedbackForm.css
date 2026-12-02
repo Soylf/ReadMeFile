@@ -20,7 +20,8 @@
 }
 
 .feedback input {
-    width: 100%;
+    width: 300px;
+    height: auto;
     padding: 10px 12px;
     border-radius: 6px;
     font-size: 1rem;
@@ -39,4 +40,12 @@
 
 .feedback .submit:hover {
     background-color: #2196F3;
+}
+
+@media (max-width: 768px) {
+    .feedback {
+        width: 90%;
+        height: auto;
+        align-items: center;
+    }
 }

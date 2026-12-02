@@ -1,9 +1,38 @@
+.burger-btn {
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    color: #ffffff;
+    background: linear-gradient(135deg, #b12b2b 0%, #344967 100%);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+    cursor: pointer;
+}
+
+.burger-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.45);
+    filter: brightness(1.05);
+}
+
 .menu {
     display: flex;
     gap: 20px;
     justify-content: flex-end;
     padding: 10px;
     align-items:center;
+}
+.menu.hidden {
+    display: none;
+}
+
+.menu-nav {
     top: 0;
     position: sticky;
     z-index: 100;
@@ -17,4 +46,17 @@
 }
 .menu a:hover {
     background-color: #8f685f;
+}
+
+
+@media (max-width: 768px) {
+    .menu {
+        align-items: flex-end;
+        flex-direction: column;
+        padding: 10px 0 10px 10px;
+    }
+
+    .menu a {
+        border-radius: 20px;
+    }
 }
