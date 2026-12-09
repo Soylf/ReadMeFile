@@ -13,6 +13,9 @@
             2px -3px 5px rgba(163, 142, 198, 0.45),
             -2px -3px 5px rgba(163, 142, 198, 0.45);
 }
+.card.hidden {
+    display: none;
+}
 
 .card h3 {
     text-align: center;

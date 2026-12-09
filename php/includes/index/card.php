@@ -47,9 +47,9 @@ $cardContainer = [
 ];
     foreach($cardContainer as $card) {
         echo '
-            <div class="card">
+            <div class="card" id="card">
                 <div class= "show">
-                    <h3>' . $card['title'] . '</h3>
+                    <h3 class="card-name">' . $card['title'] . '</h3>
                     <img src="' . $card['img'] . '" alt="' . $card['alt'] . '">
                 </div>
 

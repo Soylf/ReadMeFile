@@ -1,0 +1,21 @@
+.search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 30px auto 40px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 10;
+}
+
+.search-card-input {
+    padding: 15px 25px;
+    border-radius: 20px;
+    border: 2px solid #5e423a;
+    background-color: #93675a;
+    box-shadow:
+            2px 4px 5px rgb(147 103 90),
+            -2px -2px 5px rgb(122 66 48);
+}

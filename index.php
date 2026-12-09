@@ -31,7 +31,8 @@
     <div class="grid-section">
       <h2>Список трэков Ликаона</h2>
 
-      <div class="cont" id="cont">
+    <?php require 'php/includes/index/searchCard.php';?>
+    <div class="cont" id="cont">
         <?php require 'php/includes/index/card.php'; ?>
     </div>
 
