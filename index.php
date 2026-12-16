@@ -32,7 +32,7 @@
       <h2>Список трэков Ликаона</h2>
 
     <?php require 'php/includes/index/searchCard.php';?>
-    <div class="cont" id="cont">
+    <div class="catalog-container" id="catalog-container">
         <?php require 'php/includes/index/card.php'; ?>
     </div>
 
